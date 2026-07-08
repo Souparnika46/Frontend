@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo h2 {
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links .nav-link {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-links .nav-link:hover {
+  color: yellow;
+}
+
+/* ആക്ടീവ് ആയ ലിങ്കിനെ മങ്ങിക്കാനുള്ള സ്റ്റൈൽ */
+.active-link {
+  opacity: 0.5;
+  pointer-events: none; /* ലിങ്കിൽ ക്ലിക്ക് ചെയ്യുന്നത് തടയാം */
+  cursor: default;
+  color: #ddd !important;
+}
